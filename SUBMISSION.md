@@ -2,9 +2,9 @@
 
 ## Links
 
-- **Live app:** <PASTE_VERCEL_URL_HERE>
+- **Live app:** https://ajaia-docs-phi-ivory.vercel.app
 - **Walkthrough video:** see `VIDEO_URL.txt`
-- **Source code:** this folder (also at <PASTE_GITHUB_URL_HERE>)
+- **Source code:** this folder (also at https://github.com/Nagamani567/ajaia-docs)
 
 ## Test accounts
 

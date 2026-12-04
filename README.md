@@ -2,7 +2,7 @@
 
 A small full-stack document editor inspired by Google Docs: create, edit and format documents, import files, and share them with other users.
 
-**Live app:** <PASTE_VERCEL_URL_HERE>
+**Live app:** https://ajaia-docs-phi-ivory.vercel.app
 
 ## Demo accounts (no password; mocked sign-in)
 
